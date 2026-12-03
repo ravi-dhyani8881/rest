@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: rest-service-3df98dc9-7991-4270-9474-946cde0f97eb
+  namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
+  labels:
+    app: rest-app-3df98dc9-7991-4270-9474-946cde0f97eb
+spec:
+  selector:
+    app: rest-app-3df98dc9-7991-4270-9474-946cde0f97eb
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
+  type: ClusterIP
+
