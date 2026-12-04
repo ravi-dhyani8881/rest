@@ -1,21 +1,21 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: rest-ingress-c4668097-8a87-4286-a091-d8a0ecaddba2
+  name: rest-ingress-aed0d49a-775a-4c65-9dd1-1d706ef9f758
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: rest-app-c4668097-8a87-4286-a091-d8a0ecaddba2
+    app: rest-app-aed0d49a-775a-4c65-9dd1-1d706ef9f758
 spec:
   ingressClassName: nginx
   rules:
-    - host: bankrule-0is3a4.fu7muv.us-east-2.febe.kbs
+    - host: bankrule-9en6il.v3ohp2.us-east-2.febe.kbs
       http:
         paths:
-        #  - path: /febe-rest-c4668097-8a87-4286-a091-d8a0ecaddba2/
+        #  - path: /febe-rest-aed0d49a-775a-4c65-9dd1-1d706ef9f758/
           - path: /
             pathType: Prefix
             backend:
               service:
-                name: rest-service-c4668097-8a87-4286-a091-d8a0ecaddba2
+                name: rest-service-aed0d49a-775a-4c65-9dd1-1d706ef9f758
                 port:
                   number: 80
