@@ -1,13 +1,13 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: rest-service-01a49cff-0bf5-4ef8-8b62-696169631510
+  name: rest-service-60756a31-2c15-4084-a3fa-c4fe011a9b59
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: rest-app-01a49cff-0bf5-4ef8-8b62-696169631510
+    app: rest-app-60756a31-2c15-4084-a3fa-c4fe011a9b59
 spec:
   selector:
-    app: rest-app-01a49cff-0bf5-4ef8-8b62-696169631510
+    app: rest-app-60756a31-2c15-4084-a3fa-c4fe011a9b59
   ports:
     - protocol: TCP
       port: 80
