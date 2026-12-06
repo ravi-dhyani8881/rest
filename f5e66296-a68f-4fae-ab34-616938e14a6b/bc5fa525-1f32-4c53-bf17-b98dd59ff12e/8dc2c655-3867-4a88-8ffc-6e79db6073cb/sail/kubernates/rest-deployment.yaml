@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rest-app-dcaf590a-b598-4adb-bf31-eb0ea855f6ea
+  namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
+  labels:
+    app: rest-app-dcaf590a-b598-4adb-bf31-eb0ea855f6ea
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: rest-app-dcaf590a-b598-4adb-bf31-eb0ea855f6ea
+  template:
+    metadata:
+      labels:
+        app: rest-app-dcaf590a-b598-4adb-bf31-eb0ea855f6ea
+    spec:
+      containers:
+      - name: restdcaf590a-b598-4adb-bf31-eb0ea855f6ea
+        image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-8dc2c655-3867-4a88-8ffc-6e79db6073cb-rest:1.0.0
+        ports:
+        - containerPort: 8080
