@@ -8,7 +8,7 @@ metadata:
 spec:
   ingressClassName: nginx
   rules:
-    - host: rattingdemo-qsake4.crssvi.us-east-2.febe.kbs
+    - host: api.febecloud.com
       http:
         paths:
         #  - path: /febe-rest-cdd9f49a-e1c0-4e5e-a3c1-155271a8e438/
