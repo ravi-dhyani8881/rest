@@ -25,6 +25,9 @@ public class ReplyRequest {
     private String contentId;
 
 
+    private Date updateAt;
+
+
     // --- Getters & Setters ---
 
 
@@ -54,6 +57,16 @@ public class ReplyRequest {
 
     public void setContentId(String contentId) {
         this.contentId = contentId;
+    }
+
+
+
+    public Date getUpdateAt() {
+        return updateAt;
+    }
+
+    public void setUpdateAt(Date updateAt) {
+        this.updateAt = updateAt;
     }
 
 

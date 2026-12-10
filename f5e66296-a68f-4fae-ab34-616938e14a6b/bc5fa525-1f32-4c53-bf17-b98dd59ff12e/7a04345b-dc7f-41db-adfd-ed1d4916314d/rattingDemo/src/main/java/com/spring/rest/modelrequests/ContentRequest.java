@@ -19,12 +19,6 @@ public class ContentRequest {
     private String contentdesc;
 
 
-    private Date createdDate;
-
-
-    private Date updatedDate;
-
-
     // --- Getters & Setters ---
 
 
@@ -34,26 +28,6 @@ public class ContentRequest {
 
     public void setContentdesc(String contentdesc) {
         this.contentdesc = contentdesc;
-    }
-
-
-
-    public Date getCreatedDate() {
-        return createdDate;
-    }
-
-    public void setCreatedDate(Date createdDate) {
-        this.createdDate = createdDate;
-    }
-
-
-
-    public Date getUpdatedDate() {
-        return updatedDate;
-    }
-
-    public void setUpdatedDate(Date updatedDate) {
-        this.updatedDate = updatedDate;
     }
 
 

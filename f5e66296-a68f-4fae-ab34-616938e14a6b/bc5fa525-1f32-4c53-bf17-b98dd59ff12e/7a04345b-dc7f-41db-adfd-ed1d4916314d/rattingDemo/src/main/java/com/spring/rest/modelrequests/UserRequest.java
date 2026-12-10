@@ -31,6 +31,9 @@ public class UserRequest {
     private String userActivationKey;
 
 
+    private String userStatus;
+
+
     private String company;
 
 
@@ -47,12 +50,6 @@ public class UserRequest {
 
 
     private String address;
-
-
-    private Date createdDate;
-
-
-    private Date updatedDate;
 
 
     // --- Getters & Setters ---
@@ -104,6 +101,16 @@ public class UserRequest {
 
     public void setUserActivationKey(String userActivationKey) {
         this.userActivationKey = userActivationKey;
+    }
+
+
+
+    public String getUserStatus() {
+        return userStatus;
+    }
+
+    public void setUserStatus(String userStatus) {
+        this.userStatus = userStatus;
     }
 
 
@@ -164,26 +171,6 @@ public class UserRequest {
 
     public void setAddress(String address) {
         this.address = address;
-    }
-
-
-
-    public Date getCreatedDate() {
-        return createdDate;
-    }
-
-    public void setCreatedDate(Date createdDate) {
-        this.createdDate = createdDate;
-    }
-
-
-
-    public Date getUpdatedDate() {
-        return updatedDate;
-    }
-
-    public void setUpdatedDate(Date updatedDate) {
-        this.updatedDate = updatedDate;
     }
 
 

@@ -33,6 +33,8 @@ public class User implements Serializable {
 
     private String userActivationKey;
 
+    private String userStatus;
+
     private String company;
 
     private String firstName;
@@ -45,9 +47,9 @@ public class User implements Serializable {
 
     private String address;
 
-    private Date createdDate;
+    private Date createdAt;
 
-    private Date updatedDate;
+    private Date updatedAt;
 
 
 /*
@@ -60,14 +62,15 @@ public class User implements Serializable {
     private String email;
     private String password;
     private String userActivationKey;
+    private String userStatus;
     private String company;
     private String firstName;
     private String lastName;
     private String middleName;
     private String role;
     private String address;
-    private Date createdDate;
-    private Date updatedDate;
+    private Date createdAt;
+    private Date updatedAt;
 
 */
 
@@ -121,6 +124,14 @@ public class User implements Serializable {
         this.userActivationKey = userActivationKey;
     }
 
+    public String getUserStatus() {
+        return userStatus;
+    }
+
+    public void setUserStatus( String userStatus) {
+        this.userStatus = userStatus;
+    }
+
     public String getCompany() {
         return company;
     }
@@ -169,19 +180,19 @@ public class User implements Serializable {
         this.address = address;
     }
 
-    public Date getCreatedDate() {
-        return createdDate;
+    public Date getCreatedAt() {
+        return createdAt;
     }
 
-    public void setCreatedDate( Date createdDate) {
-        this.createdDate = createdDate;
+    public void setCreatedAt( Date createdAt) {
+        this.createdAt = createdAt;
     }
 
-    public Date getUpdatedDate() {
-        return updatedDate;
+    public Date getUpdatedAt() {
+        return updatedAt;
     }
 
-    public void setUpdatedDate( Date updatedDate) {
-        this.updatedDate = updatedDate;
+    public void setUpdatedAt( Date updatedAt) {
+        this.updatedAt = updatedAt;
     }
 }

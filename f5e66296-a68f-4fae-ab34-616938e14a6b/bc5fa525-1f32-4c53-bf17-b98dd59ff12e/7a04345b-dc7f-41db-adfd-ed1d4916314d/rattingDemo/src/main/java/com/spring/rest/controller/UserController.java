@@ -59,7 +59,7 @@ import com.spring.rest.validation.ValidationService;
 import io.swagger.annotations.Api;
 import io.swagger.annotations.ApiOperation;
 
-// version for 4.0.0
+// version for 5.0.0
 
 @Api(value = "User Mangment System" , description = "Service used to perform operation on user.", tags = "user")
 @RestController
@@ -536,6 +536,12 @@ public ResponseEntity<?> deleteUserByQuery(
 	        payload.put("address", user.getAddress());
 	        payload.put("company", user.getCompany());
 	        payload.put("role", user.getRole());
+
+	        String rawKey = activationCode + "+" + user.getEmail();
+	        String encodedKey = Base64.getUrlEncoder()
+	                .withoutPadding()
+	                .encodeToString(rawKey.getBytes(StandardCharsets.UTF_8));
+
 	        payload.put("userActivationKey", activationCode);
 			payload.put("password", user.getPassword());
 	        // ============================================================
@@ -556,7 +562,7 @@ public ResponseEntity<?> deleteUserByQuery(
 	        
 	    	model.addAttribute("data",
 					new ResponseMessage.Builder("User registered successfully. Please activate using email verification code.", HttpStatus.CREATED.value())
-							.withID(userId).withActivationCode(activationCode).withResponseType("created").build());
+							.withID(userId).withActivationCode(encodedKey).withResponseType("created").build());
 	        return model;
 	    } catch (Exception ex) {
 	    	return model.addAttribute("data",
@@ -705,6 +711,7 @@ public ResponseEntity<?> deleteUserByQuery(
 		String activationKey=(String)payload.get("userActivationKey");
 		try {
 		byte[] decodedBytes = Base64.getDecoder().decode(activationKey);
+		String decodedKey = new String(decodedBytes, StandardCharsets.UTF_8);
 		//	String decodedString = new String(decodedBytes);
 			
 			String[] parts = new String(decodedBytes).split("\\+", 2);
