@@ -23,6 +23,8 @@ public class Review implements Serializable {
     @JsonProperty("ID")
     private String iD;
 
+    private String ratting;
+
     private String contentId;
 
     private String userId;
@@ -37,6 +39,7 @@ public class Review implements Serializable {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private String iD;
+    private String ratting;
     private String contentId;
     private String userId;
     private Date createdAt;
@@ -52,6 +55,14 @@ public class Review implements Serializable {
     @JsonProperty("ID")
     public void setID( String iD) {
         this.iD = iD;
+    }
+
+    public String getRatting() {
+        return ratting;
+    }
+
+    public void setRatting( String ratting) {
+        this.ratting = ratting;
     }
 
     public String getContentId() {

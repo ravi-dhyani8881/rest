@@ -16,6 +16,9 @@ public class ReviewRequest {
 
     // --- Fields ---
 
+    private String ratting;
+
+
     private String contentId;
 
 
@@ -23,6 +26,16 @@ public class ReviewRequest {
 
 
     // --- Getters & Setters ---
+
+
+    public String getRatting() {
+        return ratting;
+    }
+
+    public void setRatting(String ratting) {
+        this.ratting = ratting;
+    }
+
 
 
     public String getContentId() {

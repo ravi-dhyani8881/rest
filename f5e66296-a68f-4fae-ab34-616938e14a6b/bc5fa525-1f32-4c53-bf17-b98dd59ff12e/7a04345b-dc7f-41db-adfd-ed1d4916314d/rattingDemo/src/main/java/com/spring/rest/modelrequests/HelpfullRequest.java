@@ -25,12 +25,6 @@ public class HelpfullRequest {
     private String userId;
 
 
-    private Date createdDate;
-
-
-    private Date updatedDate;
-
-
     // --- Getters & Setters ---
 
 
@@ -60,26 +54,6 @@ public class HelpfullRequest {
 
     public void setUserId(String userId) {
         this.userId = userId;
-    }
-
-
-
-    public Date getCreatedDate() {
-        return createdDate;
-    }
-
-    public void setCreatedDate(Date createdDate) {
-        this.createdDate = createdDate;
-    }
-
-
-
-    public Date getUpdatedDate() {
-        return updatedDate;
-    }
-
-    public void setUpdatedDate(Date updatedDate) {
-        this.updatedDate = updatedDate;
     }
 
 
