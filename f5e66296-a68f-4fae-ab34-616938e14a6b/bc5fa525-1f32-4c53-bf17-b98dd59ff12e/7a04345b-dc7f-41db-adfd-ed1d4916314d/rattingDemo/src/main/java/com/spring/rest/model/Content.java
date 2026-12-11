@@ -23,6 +23,8 @@ public class Content implements Serializable {
     @JsonProperty("ID")
     private String iD;
 
+    private String userId;
+
     private String contentdesc;
 
     private Date createdAt;
@@ -35,6 +37,7 @@ public class Content implements Serializable {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private String iD;
+    private String userId;
     private String contentdesc;
     private Date createdAt;
     private Date updatedAt;
@@ -49,6 +52,14 @@ public class Content implements Serializable {
     @JsonProperty("ID")
     public void setID( String iD) {
         this.iD = iD;
+    }
+
+    public String getUserId() {
+        return userId;
+    }
+
+    public void setUserId( String userId) {
+        this.userId = userId;
     }
 
     public String getContentdesc() {

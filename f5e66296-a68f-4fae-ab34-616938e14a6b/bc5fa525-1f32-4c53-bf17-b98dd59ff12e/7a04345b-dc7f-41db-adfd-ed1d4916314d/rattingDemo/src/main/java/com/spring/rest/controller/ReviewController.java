@@ -3,6 +3,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.LinkedHashMap;
 import java.util.Map;
+import java.nio.charset.StandardCharsets;
 import java.util.Base64;
 import java.util.stream.Collectors;
 
@@ -59,7 +60,7 @@ import com.spring.rest.validation.ValidationService;
 import io.swagger.annotations.Api;
 import io.swagger.annotations.ApiOperation;
 
-// version for 6.0.0
+// version for 7.0.0
 
 @Api(value = "Review Mangment System" , description = "Service used to perform operation on review.", tags = "review")
 @RestController

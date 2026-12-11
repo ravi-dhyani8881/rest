@@ -16,10 +16,23 @@ public class ContentRequest {
 
     // --- Fields ---
 
+    private String userId;
+
+
     private String contentdesc;
 
 
     // --- Getters & Setters ---
+
+
+    public String getUserId() {
+        return userId;
+    }
+
+    public void setUserId(String userId) {
+        this.userId = userId;
+    }
+
 
 
     public String getContentdesc() {
