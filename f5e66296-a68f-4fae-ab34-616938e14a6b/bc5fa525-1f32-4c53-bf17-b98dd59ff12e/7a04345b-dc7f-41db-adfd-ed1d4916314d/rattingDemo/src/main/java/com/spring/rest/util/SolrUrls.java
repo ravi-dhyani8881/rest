@@ -5,7 +5,7 @@ package com.spring.rest.util;
 public interface SolrUrls {
 	public static String protocol="http";
 			
-	public static String host="solr-service-461550a1-3cbe-4396-be3d-a797a6cc0e37";
+	public static String host="solr-service-196ad7f6-89d4-428d-8410-8f6e089a88a0";
 			
 	
     public static String port="80";
@@ -34,7 +34,7 @@ package com.spring.rest.util;
 
 public interface SolrUrls {
     public static String protocol = "http";
-    public static String host = "solr-service-461550a1-3cbe-4396-be3d-a797a6cc0e37";
+    public static String host = "solr-service-196ad7f6-89d4-428d-8410-8f6e089a88a0";
     public static String port = "80";
     public static String context = "solr";
 							

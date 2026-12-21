@@ -1,21 +1,21 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: rest-ingress-461550a1-3cbe-4396-be3d-a797a6cc0e37
+  name: rest-ingress-196ad7f6-89d4-428d-8410-8f6e089a88a0
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: rest-app-461550a1-3cbe-4396-be3d-a797a6cc0e37
+    app: rest-app-196ad7f6-89d4-428d-8410-8f6e089a88a0
 spec:
   ingressClassName: nginx
   rules:
-    - host: rattingdemo-ue73hs.qm3rx4.us-east-2.febe.kbs
+    - host: rattingdemo-dvzkfq.rbrw7v.us-east-2.febe.kbs
       http:
         paths:
-        #  - path: /febe-rest-461550a1-3cbe-4396-be3d-a797a6cc0e37/
+        #  - path: /febe-rest-196ad7f6-89d4-428d-8410-8f6e089a88a0/
           - path: /
             pathType: Prefix
             backend:
               service:
-                name: rest-service-461550a1-3cbe-4396-be3d-a797a6cc0e37
+                name: rest-service-196ad7f6-89d4-428d-8410-8f6e089a88a0
                 port:
                   number: 80
