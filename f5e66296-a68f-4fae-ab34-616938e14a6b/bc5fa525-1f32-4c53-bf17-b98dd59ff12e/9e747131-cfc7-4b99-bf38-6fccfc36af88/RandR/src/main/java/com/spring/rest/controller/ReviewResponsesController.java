@@ -60,7 +60,7 @@ import com.spring.rest.validation.ValidationService;
 import io.swagger.annotations.Api;
 import io.swagger.annotations.ApiOperation;
 
-// version for 36.0.0
+// version for 37.0.0
 
 @Api(value = "ReviewResponses Mangment System" , description = "Service used to perform operation on review_responses.", tags = "review_responses")
 @RestController
