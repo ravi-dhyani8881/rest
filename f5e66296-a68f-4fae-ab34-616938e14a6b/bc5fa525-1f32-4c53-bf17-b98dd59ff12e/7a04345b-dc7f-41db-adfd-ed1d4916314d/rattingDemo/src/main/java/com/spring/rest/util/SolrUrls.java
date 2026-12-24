@@ -5,7 +5,7 @@ package com.spring.rest.util;
 public interface SolrUrls {
 	public static String protocol="http";
 			
-	public static String host="solr-service-ca18aead-7bcf-400b-8c2e-82ffb35ec464";
+	public static String host="solr-service-c06a6595-a299-499b-ae8b-80c33d03df09";
 			
 	
     public static String port="80";
@@ -25,6 +25,7 @@ public interface SolrUrls {
     public static final String HELPFULL_URL = baseUrl+"/"+"helpfull";
     public static final String DISLIKE_URL = baseUrl+"/"+"dislike";
     public static final String REPLY_URL = baseUrl+"/"+"reply";
+    public static final String RAVI_URL = baseUrl+"/"+"ravi";
 }
 
 */
@@ -34,7 +35,7 @@ package com.spring.rest.util;
 
 public interface SolrUrls {
     public static String protocol = "http";
-    public static String host = "solr-service-ca18aead-7bcf-400b-8c2e-82ffb35ec464";
+    public static String host = "solr-service-c06a6595-a299-499b-ae8b-80c33d03df09";
     public static String port = "80";
     public static String context = "solr";
 							
@@ -49,5 +50,6 @@ public interface SolrUrls {
     public static final String HELPFULL_URL = baseUrl + "/" + "helpfull";
     public static final String DISLIKE_URL = baseUrl + "/" + "dislike";
     public static final String REPLY_URL = baseUrl + "/" + "reply";
+    public static final String RAVI_URL = baseUrl + "/" + "ravi";
 }
 

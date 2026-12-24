@@ -1,21 +1,21 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: rest-ingress-ca18aead-7bcf-400b-8c2e-82ffb35ec464
+  name: rest-ingress-c06a6595-a299-499b-ae8b-80c33d03df09
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: rest-app-ca18aead-7bcf-400b-8c2e-82ffb35ec464
+    app: rest-app-c06a6595-a299-499b-ae8b-80c33d03df09
 spec:
   ingressClassName: nginx
   rules:
     - host: api.febecloud.com
       http:
         paths:
-        #  - path: /febe-rest-ca18aead-7bcf-400b-8c2e-82ffb35ec464/
+        #  - path: /febe-rest-c06a6595-a299-499b-ae8b-80c33d03df09/
           - path: /
             pathType: Prefix
             backend:
               service:
-                name: rest-service-ca18aead-7bcf-400b-8c2e-82ffb35ec464
+                name: rest-service-c06a6595-a299-499b-ae8b-80c33d03df09
                 port:
                   number: 80
