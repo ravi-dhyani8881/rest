@@ -1,11 +1,11 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: rest-ingress-1234
+  name: rest-ingress-14d93769-1e40-4692-9237-bc2e27292301
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: rest-app-c06a6595-a299-499b-ae8b-80c33d03df09
-    version-id: "1234"
+    app: rest-app-14d93769-1e40-4692-9237-bc2e27292301
+    version-id: 14d93769-1e40-4692-9237-bc2e27292301
   annotations:
     nginx.ingress.kubernetes.io/use-regex: "true"
     nginx.ingress.kubernetes.io/rewrite-target: /$2
@@ -15,10 +15,10 @@ spec:
     - host: api.febecloud.com
       http:
         paths:
-          - path: /38da11e2-ac31-4e44-83e3-abd70735f9e5(/|$)(.*)
+          - path: /14d93769-1e40-4692-9237-bc2e27292301(/|$)(.*)
             pathType: ImplementationSpecific
             backend:
               service:
-                name: rest-service-38da11e2-ac31-4e44-83e3-abd70735f9e5
+                name: rest-service-14d93769-1e40-4692-9237-bc2e27292301
                 port:
                   number: 80
