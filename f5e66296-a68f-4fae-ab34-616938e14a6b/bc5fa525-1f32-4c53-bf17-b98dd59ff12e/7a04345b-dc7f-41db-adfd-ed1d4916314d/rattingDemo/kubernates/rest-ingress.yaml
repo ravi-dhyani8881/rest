@@ -15,10 +15,10 @@ spec:
     - host: api.febecloud.com
       http:
         paths:
-          - path: /689cad4b-87e5-4c99-9879-ab858849fa41(/|$)(.*)
+          - path: /c2e9bea9-bfe5-46a2-9cb6-f1d22a75d5b5(/|$)(.*)
             pathType: ImplementationSpecific
             backend:
               service:
-                name: rest-service-689cad4b-87e5-4c99-9879-ab858849fa41
+                name: rest-service-c2e9bea9-bfe5-46a2-9cb6-f1d22a75d5b5
                 port:
                   number: 80
