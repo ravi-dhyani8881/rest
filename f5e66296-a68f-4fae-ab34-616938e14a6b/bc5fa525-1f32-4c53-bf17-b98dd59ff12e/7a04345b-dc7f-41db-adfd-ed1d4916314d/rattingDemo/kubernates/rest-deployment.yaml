@@ -1,22 +1,22 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: rest-app-49ea9463-f666-41f3-9399-c22e6ba49317
+  name: rest-app-ded80599-e1f7-4cb8-b9e2-5811414063fc
   namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
   labels:
-    app: rest-app-49ea9463-f666-41f3-9399-c22e6ba49317
+    app: rest-app-ded80599-e1f7-4cb8-b9e2-5811414063fc
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: rest-app-49ea9463-f666-41f3-9399-c22e6ba49317
+      app: rest-app-ded80599-e1f7-4cb8-b9e2-5811414063fc
   template:
     metadata:
       labels:
-        app: rest-app-49ea9463-f666-41f3-9399-c22e6ba49317
+        app: rest-app-ded80599-e1f7-4cb8-b9e2-5811414063fc
     spec:
       containers:
-      - name: rest49ea9463-f666-41f3-9399-c22e6ba49317
-        image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-7a04345b-dc7f-41db-adfd-ed1d4916314d-rest:40.0.0
+      - name: restded80599-e1f7-4cb8-b9e2-5811414063fc
+        image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-7a04345b-dc7f-41db-adfd-ed1d4916314d-rest:41.0.0
         ports:
         - containerPort: 8080
