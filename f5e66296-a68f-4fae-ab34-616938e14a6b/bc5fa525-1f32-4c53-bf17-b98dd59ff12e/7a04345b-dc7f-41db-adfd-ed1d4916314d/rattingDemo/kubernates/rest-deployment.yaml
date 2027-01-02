@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rest-app-960b496b-3406-4e6d-906f-bf3c5a876d2b
+  namespace: 2e49f282-85d5-4866-af7d-8133a75e6769
+  labels:
+    app: rest-app-960b496b-3406-4e6d-906f-bf3c5a876d2b
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: rest-app-960b496b-3406-4e6d-906f-bf3c5a876d2b
+  template:
+    metadata:
+      labels:
+        app: rest-app-960b496b-3406-4e6d-906f-bf3c5a876d2b
+    spec:
+      containers:
+      - name: rest960b496b-3406-4e6d-906f-bf3c5a876d2b
+        image: ravi8881/2e49f282-85d5-4866-af7d-8133a75e6769-f5e66296-a68f-4fae-ab34-616938e14a6b-bc5fa525-1f32-4c53-bf17-b98dd59ff12e-7a04345b-dc7f-41db-adfd-ed1d4916314d-rest:59.0.0
+        ports:
+        - containerPort: 8080
